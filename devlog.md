@@ -1,0 +1,3 @@
+- import is ES modules, require is CommonJS. This project uses CommonJS. Always require().
+- await result comes back as an object. Destructure it before using the values.
+- module.exports = { fn } matches const { fn } = require()
