@@ -46,3 +46,19 @@ git commit -m "feat: phase 3 - GET /job/:id endpoint
 - full queue flow working end to end"
 
 git push
+
+
+git add .
+git commit -m "feat: phase 4 - multi-language support via runner map
+
+- added shared/runner/languageRunner.js with image/command/extension per language
+- codeExecutor now looks up runner by language instead of hardcoding node:22
+- fixed export/require mismatch (project is CommonJS, not ESM)
+- added guard clause for unsupported languages, returns 200 with error message (not a system failure)
+- fixed stdout vs stderr confusion: docker image-pull logs land on stderr even on success
+- clear error field when exitCode is 0, keep it when non-zero
+- consistent result shape across all branches: { output, exitCode, error } always present
+- added child.on('error') handler for cases where docker itself fails to spawn
+- verified working end-to-end: javascript, python, and unsupported-language paths"
+
+git push
